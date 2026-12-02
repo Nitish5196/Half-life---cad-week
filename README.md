@@ -1,5 +1,5 @@
 # Pocket tide
-A Sea-Themed Pocket Watch Charging Case
+A Sea-Themed Pocket Watch  Case
 
 A sea themed box with hinges and random pearls and sea shells on it.you can place a sphere(the spherical pocket watch) 
 
@@ -16,3 +16,7 @@ it has space on bottom of the lid and top of the box to attach magnets so they c
  
  incase you didnt see it 
 
+## BOM
+| Part | Quantity | Total Cost(USD) | Vendor |
+|---|---:|---:|---|
+| 3D part | 1 | $25 | [Printing legion](https://printlegion.hackclub.com/)|
